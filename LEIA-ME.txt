@@ -1,0 +1,22 @@
+AGUADO & CIA LTDA - SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: página institucional
+- privacidade.html: política de privacidade
+- termos.html: termos de uso
+- assets/css/style.css: estilos personalizados
+- assets/img/loja-ferragens-gerada.png: imagem ilustrativa gerada por IA
+
+COMO VISUALIZAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. O Bootstrap e os ícones são carregados por CDN; é necessária conexão com a internet para esses recursos.
+
+ANTES DE PUBLICAR
+- Confirme se endereço, telefone, e-mail e dados cadastrais continuam corretos.
+- Revise os textos jurídicos com profissional habilitado para refletir os processos reais da empresa.
+- Se instalar Google Analytics, Google Ads tag, Meta Pixel, formulário, chat ou cookies não essenciais, atualize a Política de Privacidade e implemente aviso/gestão de consentimento quando aplicável.
+- Configure HTTPS e teste todos os links no domínio definitivo.
+- As imagens são ilustrativas e geradas por IA; substitua-as pelas fotos reais que o proprietário enviar, se preferir.
+- Não há formulário funcional nem integração de orçamento nesta versão; o contato é feito por telefone, e-mail e WhatsApp.
